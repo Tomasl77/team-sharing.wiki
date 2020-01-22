@@ -35,3 +35,11 @@ Java, Java or Java? Of course, it's Java !!! Doesn't have more to say. I love Ja
 ***
 
 ## Database : _Postgresql_ (RDBMS)
+
+I choose a RDBMS for several reasons : 
+
+* Relational database normalization means that each fact in your data is stored only once, so you shouldn't get data anomalies.
+
+* Data types help to ensure data in a given column is well-formed.  CHECK constraints can further validate data (if your RDBMS supports CHECK constraints).
+
+* Enforcement of declarative constraints, such as NOT NULL, UNIQUE KEY, or FOREIGN KEY (yes, you can benefit from foreign keys even though you don't use joins in your queries).
