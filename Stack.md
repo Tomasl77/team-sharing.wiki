@@ -34,12 +34,14 @@ Java, Java or Java? Of course, it's Java !!! Doesn't have more to say. I love Ja
 
 ***
 
-## Database : _Postgresql_ (RDBMS)
+## Database : _MySql_ (RDBMS)
 
-I choose a RDBMS for several reasons : 
+I choose a MySql for several reasons : 
 
-* Relational database normalization means that each fact in your data is stored only once, so you shouldn't get data anomalies.
+* Free !
 
-* Data types help to ensure data in a given column is well-formed.  CHECK constraints can further validate data (if your RDBMS supports CHECK constraints).
+* MySQL is globally renowned for being the most secure and reliable database management system used in popular web applications like WordPress, Drupal, Joomla, Facebook and Twitter. .
 
-* Enforcement of declarative constraints, such as NOT NULL, UNIQUE KEY, or FOREIGN KEY (yes, you can benefit from foreign keys even though you don't use joins in your queries).
+* MySQL offers exceptional quick-start capability with the average time from software download to installation completion being less than fifteen minutes. This rule holds true whether the platform is Microsoft Windows and Linux (I use both).
+
+* MySQL offers exceptional security features that ensure absolute data protection. In terms of database authentication, MySQL provides powerful mechanisms for ensuring only authorized users have entry to the database server, with the ability to block users down to the client machine level being possible (SSH and SSL support are also provided to ensure safe and secure connections).
